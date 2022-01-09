@@ -1,19 +1,8 @@
-#  Welcome my self ADITHYA J HOSAMANI 
- 
-## WE ARE FOUR MEMBERS IN OUR TEAM 
-
-|slno | student name| student roll no |
-|-----|-------------|-----------------|
-|1|Sohan B Ambli |106| 
-|2| Adithya J Hosamani|111|
-|3| Suhail Ahmad Lone |127|
-|4| S Mohammed Irshaad |149|
-### HOBBIES OF MY TEAMMATES 
-|SLNO|NAME|HOBBIES|
-|----|----|-------|
-|1|SOHAN|BIKE RIDING| 
-|2|ADITHYA|PLAYING FOOTBALL| 
-|3|SUHAIL|PLAYING CRICKET|
-|4 |S MAHAMMED IRSHAAD|PLAYING FOOTBALL|
-
-# THANK YOU
+|sl.no| Mechanism name | Mechanism Description|
+|-----|----------------|----------------------|
+|1|Opstical avoiding | using ultrasonic sensor which is connected to Arduino by jumper wires which is been programmed |
+|2|Light appearing in the eyes of bot| LED lights are connected to battery by jumper wires|
+|3|Movement of body parts| D C motor is used to movement of some parts of bot ( movement of leg is connected by pin joint and tail and trunk by rocker mechanism|
+|4|Sound or music| speakers are used to play the music and sounds which is connected to the batteries|
+|5|Arduino | Arduino used to programming |
+|6|Jumper wires | connecting between two electronic devices| 
